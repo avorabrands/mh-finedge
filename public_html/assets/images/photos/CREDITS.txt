@@ -1,0 +1,15 @@
+Stock photographs from Pexels (https://www.pexels.com/license/): free for commercial use, no attribution required.
+They are generic stock images and do not show MH FinEdge Consulting's founders, staff, clients or office.
+
+accounting-tax          https://www.pexels.com/photo/4308011/
+gst-receipts            https://www.pexels.com/photo/7680681/
+registration-signing    https://www.pexels.com/photo/8815877/
+mca-documents           https://www.pexels.com/photo/33175651/
+payroll-team            https://www.pexels.com/photo/7581119/
+import-export-port      https://www.pexels.com/photo/4570835/
+team-discussion         https://www.pexels.com/photo/7581110/
+bengaluru               https://www.pexels.com/photo/36665297/
+hero-accounting         https://www.pexels.com/photo/6963847/
+
+To replace a photo, keep the same file names (name.webp at 1600px wide and name-800.webp at 800px, 3:2 ratio),
+or change the PHOTOS / catPhoto / blogPhoto maps near the top of src/build.js and rebuild.

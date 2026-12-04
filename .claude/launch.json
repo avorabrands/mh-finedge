@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "mhfe-php", "runtimeExecutable": "php", "runtimeArgs": ["-S", "localhost:8080", "-t", "public_html"], "port": 8080 }
+  ]
+}
